@@ -12,4 +12,4 @@ gem "rubocop-rails-omakase", require: false
 
 # Start debugger with binding.b [https://github.com/ruby/debug]
 # gem "debug", ">= 1.0.0"
-gem 'mongoid', '~> 8.0'
+gem 'mongoid', '~> 9.0'
